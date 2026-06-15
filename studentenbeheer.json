@@ -1,0 +1,20 @@
+[
+    {
+        "naam": "Mark",
+        "leeftijd": 20,
+        "studierichting": "Engels",
+        "cijfer": 18.0
+    },
+    {
+        "naam": "Els",
+        "leeftijd": 22,
+        "studierichting": "Wiskunde",
+        "cijfer": 16.5
+    },
+    {
+        "naam": "Peter",
+        "leeftijd": 19,
+        "studierichting": "Nederlands",
+        "cijfer": 12.5
+    }
+]
